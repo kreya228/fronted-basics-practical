@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .boxes {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+
+        .box {
+            width: 120px;
+            height: 120px;
+            background-color: black;
+            color: white;
+            font-size: 18px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+        }
+        body {
+            font-size: 16px;
+        }
+
+        @media (max-width: 600px)and (min-width: 14px) {
+            body {
+                font-size: 14px;
+            }
+        }
+
+        @media (min-width: 600px) and (max-width: 900px) {
+            body {
+                font-size: 18px;
+            }
+        }
+
+        @media (min-width: 900px)and (max-width: 24px) {
+            body {
+                font-size: 20px;
+            }
+        }
+        #myImage{
+            width:200px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- //q-1// -->
+    <form action="">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <!-- //q-2// -->
+    <div class="wrapper">
+  <div class="container">
+    <div class="box"> 1</div>
+    <div class="box"> 2</div>
+    <div class="box"> 3</div>
+  </div>
+</div>
+
+    <!-- //q-3// -->
+<style>
+        body {
+            font-size: 16px;
+        }
+
+        @media (max-width: 600px)and (min-width: 14px) {
+            body {
+                font-size: 14px;
+            }
+        }
+
+        @media (min-width: 600px) and (max-width: 900px) {
+            body {
+                font-size: 18px;
+            }
+        }
+
+        @media (min-width: 900px)and (max-width: 24px) {
+            body {
+                font-size: 20px;
+            }
+        }
+        </style>
+        </head>
+
+<body>
+    <!--//q-4//-->
+    <button id="btn">Hide Image</button>
+
+<br><br>
+
+<img id="myImage" src="tajmahal.jpg" alt="Sample Image">
+
+
+<script src="index.js"></script>
+</body>
+
+</html>
